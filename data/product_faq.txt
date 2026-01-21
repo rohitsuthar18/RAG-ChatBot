@@ -1,0 +1,16 @@
+Product FAQs - SmartHome Thermostat
+
+Q1. How do I install the SmartHome Thermostat?
+A: Use the mounting kit provided in the box and follow the installation guide. It takes about 15 minutes.
+
+Q2. Does the device support Alexa?
+A: Yes, SmartHome Thermostat is compatible with Amazon Alexa and Google Assistant.
+
+Q3. What is the warranty period?
+A: The device comes with a 2-year manufacturer warranty from the date of purchase.
+
+Q4. How to reset the thermostat?
+A: Press and hold the main button for 10 seconds until the LED blinks rapidly.
+
+Q5. Can I access it remotely?
+A: Yes, install the SmartHome app on your phone and log in using the registered email.
