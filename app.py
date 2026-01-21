@@ -8,7 +8,7 @@ from langchain_huggingface import HuggingFaceEndpoint
 import getpass
 import os
 
-os.environ["HUGGINGFACEHUB_API_TOKEN"] = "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"
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 # generator = ChatHuggingFace("text-generation", model="mistralai/Mistral-7B-Instruct-v0.1")
 from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
 
